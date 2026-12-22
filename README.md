@@ -1,28 +1,30 @@
-# spk-mod — Minecraft Forge 1.20.1 用のペットMOD
+# spk-mod — A pet mod for Minecraft Forge 1.20.1
 
-## 概要
+English | [日本語](README.ja.md)
 
-- Minecraft Forge 1.20.1(Java 17・公式マッピング)向けのMOD
-- 手懐けるとついてくるペットMOB `SpkPet` を追加する
-- 挙動はWolf相当(手懐け・追従・餌での回復)
-- モデルはBlockbenchで作成(`spk_pet.bbmodel` / `spk_pet.java`)
+## Overview
 
-## 必要環境
+- A mod for Minecraft Forge 1.20.1 (Java 17, official mappings)
+- Adds a pet mob `SpkPet` that follows you once tamed
+- Behavior equivalent to a wolf (taming, following, healing with food)
+- Model created with Blockbench (`spk_pet.bbmodel` / `spk_pet.java`)
+
+## Requirements
 
 - Java 17
-- gradle(ラッパー同梱:`./gradlew`)
+- Gradle (wrapper included: `./gradlew`)
 
-## ビルド
+## Build
 
 ```sh
-./gradlew build      # JARを生成
-./gradlew runClient  # 開発クライアントを起動
+./gradlew build      # Generate the JAR
+./gradlew runClient  # Launch the development client
 ```
 
-## 制限
+## Limitations
 
-- お座り・野生スポーン・繁殖は対象外(出現はスポーンエッグのみ)
+- Sitting, wild spawning, and breeding are out of scope (obtainable only via spawn egg)
 
-## ライセンス
+## License
 
-未設定。
+Not specified.
